@@ -1,0 +1,27 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large raw source files
+raw/**/*.pdf
+raw/**/*.PDF
+raw/assets/
+
+# Local Quartz working copy
+quartz/
+
+# Local preview site; track docs/ for public GitHub Pages instead
+wiki_html/
+
+# Optional generated site files that are not needed for local viewing
+wiki_html/404.html
+wiki_html/favicon.ico
+wiki_html/index.xml
+wiki_html/sitemap.xml
+wiki_html/tags/
+wiki_html/static/og-image.png
+wiki_html/**/*-og-image.webp
